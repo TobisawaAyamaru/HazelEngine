@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SandBox", "SandBox\SandBox.vcxproj", "{AC628CC0-1876-4A9C-8D8F-3A643C714544}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Hazel", "Hazel\Hazel.vcxproj", "{3E748E27-84FE-41EF-B1E7-23FDCB61DBE0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E748E27-84FE-41EF-B1E7-23FDCB61DBE0}.Debug|x64.ActiveCfg = Debug|x64
+		{3E748E27-84FE-41EF-B1E7-23FDCB61DBE0}.Debug|x64.Build.0 = Debug|x64
+		{3E748E27-84FE-41EF-B1E7-23FDCB61DBE0}.Release|x64.ActiveCfg = Release|x64
+		{3E748E27-84FE-41EF-B1E7-23FDCB61DBE0}.Release|x64.Build.0 = Release|x64
+		{AC628CC0-1876-4A9C-8D8F-3A643C714544}.Debug|x64.ActiveCfg = Debug|x64
+		{AC628CC0-1876-4A9C-8D8F-3A643C714544}.Debug|x64.Build.0 = Debug|x64
+		{AC628CC0-1876-4A9C-8D8F-3A643C714544}.Release|x64.ActiveCfg = Release|x64
+		{AC628CC0-1876-4A9C-8D8F-3A643C714544}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8B74FF11-D0A5-4039-9906-48537434CC69}
+	EndGlobalSection
+EndGlobal
