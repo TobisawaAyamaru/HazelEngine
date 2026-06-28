@@ -1,10 +1,26 @@
 #include <Hazel.h>
 
-class  Sandbox: public Hazel::Application
+
+class ExampleLayer : public Hazel::Layer {
+public:
+	ExampleLayer() : Layer("Example") {
+
+	}
+
+	void OnUpdate()override {
+		HZ_INFO("ExampleLayer::Update");
+	}
+
+	void OnEvent(Hazel::Event& event)override {
+		HZ_TRACE("OnEvent:{0}", event);
+	}
+};
+
+class Sandbox: public Hazel::Application
 {
 public:
 	Sandbox() {
-
+		PushLayer(new ExampleLayer());
 	}
 
 	~Sandbox() {
@@ -12,9 +28,8 @@ public:
 	}
 };
 
-int main() {
-	Sandbox* sandbox = new Sandbox();
-	sandbox->Run();
-	delete sandbox;
+Hazel::Application* Hazel::CreateApplication() {
+
+	return new Sandbox();
 
 }
