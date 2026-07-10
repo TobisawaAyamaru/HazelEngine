@@ -12,7 +12,7 @@ namespace Hazel {
 		None=0,
 		WindowClose,WindowResize,WindowFocus,WIndowLostFocus,WindowMoved,
 		AppTick,AppUpdate,AppRender,
-		KeyPressed, KeypressDown, KeyReleased,
+		KeyPressed, KeypressDown, KeyReleased,KeyTyped,
 		MouseButtonPressed,MouseBottonReleased,MouseMoved,MouseScrolled
 	};
 
@@ -87,6 +87,8 @@ class HAZEL_API Event
 		return os << e.ToString();
 
 	}
+
+
 
 	inline std::string format_as(const Event& e)
 	{
